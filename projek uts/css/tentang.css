@@ -1,0 +1,7 @@
+body { font-family: Arial; background: #fafafa; margin: 0; }
+header { background: #222; color: white; padding: 20px; text-align: center; }
+nav a { color: white; text-decoration: none; margin: 0 10px; }
+.about { max-width: 800px; margin: 30px auto; padding: 0 20px; background: white; border-radius: 10px; box-shadow: 0 0 5px rgba(0,0,0,0.1); }
+.about h2 { color: #ff6600; }
+.about p, .about ul { line-height: 1.6; }
+footer { background: #222; color: white; text-align: center; padding: 10px; }
